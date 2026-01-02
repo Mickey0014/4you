@@ -1,0 +1,68 @@
+/* ================================
+   SOCIAL MEDIA SERVICE PAGE ONLY
+================================ */
+
+.service-page .hero {
+  min-height: 70vh;
+}
+
+/* ACTOR TRAIN */
+.service-page .actor-train-wrapper {
+  overflow: hidden;
+  width: 100%;
+  margin: 50px 0;
+
+  /* Premium fade edges */
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+}
+
+.service-page .actor-train {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  width: max-content;
+  gap: 12px;
+  animation: actorScroll 22s linear infinite;
+}
+
+.service-page .actor-train img {
+  width: 200px;
+  height: 250px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+/* PERFECT SEAMLESS LOOP */
+@keyframes actorScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause on hover */
+.service-page .actor-train:hover {
+  animation-play-state: paused;
+}
+
+.service-page .pr-content {
+  max-width: 800px;
+  margin: 40px auto 0;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+/* Pricing cards */
+.service-page .card {
+  padding: 25px;
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4you | Social Media Marketing</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">4<span>you</span></div>
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero reveal">
+    <h1>Marketing Made <span>4 You</span></h1>
+    <p>We grow your brand with powerful digital strategies.</p>
+    <button onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">
+      Get Started
+    </button>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <h2 class="reveal">Our Services</h2>
+    <p class="reveal subtitle">
+      Everything you need to grow your brand online
+    </p>
+
+    <div class="service-box">
+
+      <a href="/service-social" class="card reveal">
+        <img src="/images/social-media.jpg" alt="Social Media Management">
+        <h3>Social Media Management</h3>
+        <p>Profile handling, engagement & consistent growth.</p>
+      </a>
+
+      <a href="/service-content" class="card reveal">
+        <img src="/images/content.jpg" alt="Content Creation">
+        <h3>Content Creation</h3>
+        <p>Designs, reels, videos & viral creatives.</p>
+      </a>
+
+      <a href="/service-ads" class="card reveal">
+        <img src="/images/ads.jpg" alt="Paid Ads">
+        <h3>Paid Ads</h3>
+        <p>High-converting Facebook & Google Ads.</p>
+      </a>
+
+      <a href="/service-brand" class="card reveal">
+        <img src="/images/brand.jpg" alt="Brand Growth">
+        <h3>Brand Growth</h3>
+        <p>Long-term authority & organic scaling.</p>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact reveal" id="contact">
+    <h2>Contact Us</h2>
+    <p class="subtitle">Tell us about your project</p>
+
+    <form action="/contact" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
